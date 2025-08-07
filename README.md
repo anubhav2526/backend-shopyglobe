@@ -2,6 +2,12 @@
 
 A complete Node.js and Express.js backend API for the ShoppyGlobe e-commerce application with MongoDB integration and JWT authentication.
 
+## 📁 GitHub Repository
+**Repository Link**: [https://github.com/anubhav2526/backend-shopyglobe](https://github.com/anubhav2526/backend-shopyglobe)
+
+## 🚀 Live Demo
+**API Base URL**: `http://localhost:3000` (when running locally)
+
 ## 🚀 Features
 
 - **Node.js & Express.js Setup** - Complete API structure with proper routing
@@ -22,8 +28,8 @@ A complete Node.js and Express.js backend API for the ShoppyGlobe e-commerce app
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd shopyglobe-api
+   git clone https://github.com/anubhav2526/backend-shopyglobe.git
+   cd backend-shopyglobe
    ```
 
 2. **Install dependencies**
